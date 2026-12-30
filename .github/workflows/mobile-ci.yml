@@ -1,0 +1,15 @@
+name: mobile-ci
+on:
+  push:
+    branches: [3x3-cube-trainer]
+  pull_request:
+
+jobs:
+  core-and-gates:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Core EditMode tests (dotnet)
+        run: bash Scripts/ci/run-core-tests.sh
+      - name: Release greps (R1/R3/R14 subset)
+        run: bash Scripts/ci/check-release-gates.sh

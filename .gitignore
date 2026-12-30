@@ -1,0 +1,16 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]in/
+dotnet/**/bin/
+dotnet/**/obj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+*.csproj
+!dotnet/**/*.csproj
+*.sln
+*.user
+.idea/
+.DS_Store
