@@ -1,0 +1,147 @@
+{
+  "meta": { "catalog_version": 1, "schema_version": 1 },
+  "entries": [
+    {
+      "id": "lbl-beginner-intro",
+      "title": "LBL Beginner — White Cross",
+      "description": "Layer-by-layer beginner flow (white cross moves).",
+      "category": "lbl_beginner",
+      "phaseLabel": "White Cross",
+      "attributionUrl": "https://github.com/hkociemba/RubiksCube-TwophaseSolver",
+      "steps": [
+        { "instruction": "Turn the top face clockwise.", "expectedNotation": "U", "setupFromSolved": "", "hintNotation": "U" },
+        { "instruction": "Undo the top turn.", "expectedNotation": "U'", "setupFromSolved": "U", "hintNotation": "U'" }
+      ]
+    },
+    {
+      "id": "lbl-phase-first-layer",
+      "title": "LBL Phase — First Layer",
+      "category": "lbl_phase",
+      "phaseLabel": "First Layer",
+      "attributionUrl": "https://github.com/hkociemba/RubiksCube-TwophaseSolver",
+      "steps": [
+        { "instruction": "Sexy move setup.", "expectedNotation": "R U R' U'", "setupFromSolved": "", "hintNotation": "R" }
+      ]
+    },
+    {
+      "id": "alg-sune",
+      "title": "Sune",
+      "category": "named",
+      "phaseLabel": "OLL",
+      "attributionUrl": "https://github.com/hkociemba/RubiksCube-TwophaseSolver",
+      "steps": [
+        { "instruction": "Execute Sune.", "expectedNotation": "R U R' U R U2 R'", "setupFromSolved": "F R U R' U' F'", "hintNotation": "R" }
+      ]
+    },
+    {
+      "id": "alg-anti-sune",
+      "title": "Anti-Sune",
+      "category": "named",
+      "phaseLabel": "OLL",
+      "attributionUrl": "https://github.com/hkociemba/RubiksCube-TwophaseSolver",
+      "steps": [
+        { "instruction": "Execute Anti-Sune.", "expectedNotation": "R U2 R' U' R U' R'", "setupFromSolved": "F R U R' U' F'", "hintNotation": "R" }
+      ]
+    },
+    {
+      "id": "alg-t-perm",
+      "title": "T-Perm",
+      "category": "pll",
+      "phaseLabel": "PLL",
+      "attributionUrl": "https://github.com/hkociemba/RubiksCube-TwophaseSolver",
+      "steps": [
+        { "instruction": "Execute T-Perm.", "expectedNotation": "R U R' U' R' F R2 U' R' U' R U R' F'", "setupFromSolved": "R U R' U' R' F R2 U' R' U' R U R' F'", "hintNotation": "R" }
+      ]
+    },
+    {
+      "id": "alg-u-perm",
+      "title": "U-Perm",
+      "category": "pll",
+      "phaseLabel": "PLL",
+      "attributionUrl": "https://github.com/hkociemba/RubiksCube-TwophaseSolver",
+      "steps": [
+        { "instruction": "Execute U-Perm (aa).", "expectedNotation": "R U' R U R U R U' R' U' R2", "setupFromSolved": "R U R' F' R U R' U' R' F R2 U' R'", "hintNotation": "R" }
+      ]
+    },
+    {
+      "id": "alg-a-perm",
+      "title": "A-Perm",
+      "category": "pll",
+      "phaseLabel": "PLL",
+      "attributionUrl": "https://github.com/hkociemba/RubiksCube-TwophaseSolver",
+      "steps": [
+        { "instruction": "Execute A-Perm.", "expectedNotation": "R' F R' B2 R F' R' B2 R2", "setupFromSolved": "R' F R' B2 R F' R' B2 R2", "hintNotation": "R'" }
+      ]
+    },
+    {
+      "id": "alg-h-perm",
+      "title": "H-Perm",
+      "category": "pll",
+      "phaseLabel": "PLL",
+      "attributionUrl": "https://github.com/hkociemba/RubiksCube-TwophaseSolver",
+      "steps": [
+        { "instruction": "Practice H-style edge swap (face-turn subset).", "expectedNotation": "R2 U2 R2 U2 R2 U2", "setupFromSolved": "", "hintNotation": "R2" }
+      ]
+    },
+    {
+      "id": "oll-1",
+      "title": "OLL 1 — Dot (simplified)",
+      "category": "oll",
+      "phaseLabel": "OLL",
+      "attributionUrl": "https://github.com/hkociemba/RubiksCube-TwophaseSolver",
+      "steps": [
+        { "instruction": "Apply OLL trigger.", "expectedNotation": "F R U R' U' F'", "setupFromSolved": "", "hintNotation": "F" }
+      ]
+    },
+    {
+      "id": "oll-2",
+      "title": "OLL 2 — Line (simplified)",
+      "category": "oll",
+      "phaseLabel": "OLL",
+      "attributionUrl": "https://github.com/hkociemba/RubiksCube-TwophaseSolver",
+      "steps": [
+        { "instruction": "Apply line OLL.", "expectedNotation": "F R U R' U' F'", "setupFromSolved": "F R U R' U' F'", "hintNotation": "F" }
+      ]
+    },
+    {
+      "id": "oll-3",
+      "title": "OLL 3 — Corner (simplified)",
+      "category": "oll",
+      "phaseLabel": "OLL",
+      "attributionUrl": "https://github.com/hkociemba/RubiksCube-TwophaseSolver",
+      "steps": [
+        { "instruction": "Execute Sune variant.", "expectedNotation": "R U R' U R U2 R'", "setupFromSolved": "F R U R' U' F'", "hintNotation": "R" }
+      ]
+    },
+    {
+      "id": "pll-1",
+      "title": "PLL 1 — Adjacent swap (simplified)",
+      "category": "pll",
+      "phaseLabel": "PLL",
+      "attributionUrl": "https://github.com/hkociemba/RubiksCube-TwophaseSolver",
+      "steps": [
+        { "instruction": "Apply adjacent PLL.", "expectedNotation": "R U R' F' R U R' U' R' F R2 U' R'", "setupFromSolved": "R U R' F' R U R' U' R' F R2 U' R'", "hintNotation": "R" }
+      ]
+    },
+    {
+      "id": "pll-2",
+      "title": "PLL 2 — Bar (simplified)",
+      "category": "pll",
+      "phaseLabel": "PLL",
+      "attributionUrl": "https://github.com/hkociemba/RubiksCube-TwophaseSolver",
+      "steps": [
+        { "instruction": "Apply bar PLL.", "expectedNotation": "R U R' U' R' F R2 U' R' U' R U R' F'", "setupFromSolved": "R U R' U' R' F R2 U' R' U' R U R' F'", "hintNotation": "R" }
+      ]
+    },
+    {
+      "id": "pll-3",
+      "title": "PLL 3 — Headlights (simplified)",
+      "category": "pll",
+      "phaseLabel": "PLL",
+      "attributionUrl": "https://github.com/hkociemba/RubiksCube-TwophaseSolver",
+      "steps": [
+        { "instruction": "Apply headlights PLL.", "expectedNotation": "R U R' U' R' F R2 U' R' U' R U R' F'", "setupFromSolved": "", "hintNotation": "R" }
+      ]
+    }
+  ]
+}

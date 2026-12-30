@@ -1,0 +1,16 @@
+{
+  "name": "RubiksCube.Data",
+  "rootNamespace": "RubiksCube.Data",
+  "references": [
+    "RubiksCube.Core"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
